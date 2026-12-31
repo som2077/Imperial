@@ -6,6 +6,7 @@ import {
   Outfit,
   Roboto,
   Bricolage_Grotesque,
+  Lora,
 } from "next/font/google";
 
 /**
@@ -18,7 +19,14 @@ import {
  * - WOFF2 compressed modern web format
  */
 
-// Preset 0: Bricolage Grotesque (High-impact, modern expressive grotesque - Primary)
+// Preset 0: Lora (Editorial serif matching Orchestral-AI aesthetic)
+export const fontLora = Lora({
+  subsets: ["latin"],
+  variable: "--font-lora",
+  display: "swap",
+});
+
+// Preset 1: Bricolage Grotesque (High-impact, modern expressive grotesque)
 export const fontBricolage = Bricolage_Grotesque({
   subsets: ["latin"],
   variable: "--font-bricolage",

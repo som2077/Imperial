@@ -31,6 +31,9 @@
 
 @layer base {
   :root {
+    --brand-primary: #ff6632;
+    --brand-secondary: #fc7249;
+    --brand-accent: #ffab91;
     --font-sans:
       var(--font-bricolage), "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, sans-serif;
     --background: 0 0% 100%;
@@ -106,13 +109,7 @@ button,
 input,
 select,
 textarea {
-  font-family:
-    var(--font-bricolage),
-    var(--font-sans),
-    "Bricolage Grotesque",
-    -apple-system,
-    BlinkMacSystemFont,
-    sans-serif;
+  font-family: inherit;
 }
 
 /* ==========================================================================

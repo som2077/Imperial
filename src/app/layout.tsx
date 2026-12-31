@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { fontSans, fontMono } from "@/config/fonts";
+import { fontSans, fontMono, fontLora } from "@/config/fonts";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
@@ -81,7 +81,7 @@ export default async function RootLayout({
       lang={locale}
       suppressHydrationWarning
       data-scroll-behavior="smooth"
-      className={`${fontSans.variable} ${fontMono.variable} ${fontSans.className} h-full antialiased`}
+      className={`${fontSans.variable} ${fontMono.variable} ${fontLora.variable} ${fontSans.className} h-full antialiased`}
     >
       <head>
         <script

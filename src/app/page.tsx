@@ -1,33 +1,30 @@
-import { ImperialNavbar } from "@/components/landing/imperial-navbar";
-import { ImperialHero } from "@/components/landing/imperial-hero";
-import { StudioStandards } from "@/components/landing/studio-standards";
-import { AboutStudio } from "@/components/landing/about-studio";
-import { VerificationContact } from "@/components/landing/verification-contact";
-import { ImperialFooter } from "@/components/landing/imperial-footer";
+import { HeroSection } from "@/components/orchestral/hero-section";
+import { LogoMarquee } from "@/components/orchestral/logo-marquee";
+import { FeatureOne } from "@/components/orchestral/feature-one";
+import { FeatureTwo } from "@/components/orchestral/feature-two";
+import { FeatureThree } from "@/components/orchestral/feature-three";
+import { FeatureFour } from "@/components/orchestral/feature-four";
+import { FeatureFive } from "@/components/orchestral/feature-five";
+import { StudioVerification } from "@/components/orchestral/studio-verification";
+import { CTASection } from "@/components/orchestral/cta-section";
+import { OrchestralFooter } from "@/components/orchestral/footer";
 
 export default function HomePage() {
   return (
     <div
       suppressHydrationWarning
-      className="flex min-h-screen flex-col bg-black font-sans text-white antialiased selection:bg-white selection:text-black"
+      className="flex min-h-screen flex-col bg-white font-(family-name:--font-lora) text-gray-900 antialiased selection:bg-[#ff6632] selection:text-white dark:bg-black dark:text-white"
     >
-      {/* 1. Header (Fixed, transparent → bg/80 + blur on scroll) */}
-      <ImperialNavbar />
-
-      {/* 2. Hero (Huge headline, muted subtext, primary CTA + arrow link) */}
-      <ImperialHero />
-
-      {/* 3. Engineering Standards (4 specifications, APK manifest security audit) */}
-      <StudioStandards />
-
-      {/* 4. About Us (Corporate entity, legal incorporation India, 3 core values) */}
-      <AboutStudio />
-
-      {/* 5. Legal & Contact (Physical registered address, support email, data deletion) */}
-      <VerificationContact />
-
-      {/* 6. Footer (Multi-column links, hairline border, copyright in text-subtle) */}
-      <ImperialFooter />
+      <HeroSection />
+      <LogoMarquee />
+      <FeatureOne />
+      <FeatureTwo />
+      <FeatureThree />
+      <FeatureFour />
+      <FeatureFive />
+      <StudioVerification />
+      <CTASection />
+      <OrchestralFooter />
     </div>
   );
 }
